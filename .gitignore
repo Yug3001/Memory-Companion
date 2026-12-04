@@ -1,0 +1,31 @@
+
+# Environment variables
+.env
+**/.env
+
+# Python virtual environments
+venv/
+venv311/
+env/
+backend/venv311/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Uploaded files and generated audio
+backend/uploads/
+*.wav
+
+# Node dependencies
+node_modules/
+
+# Build files
+.next/
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
